@@ -29,5 +29,8 @@ Example
 Note that some data-cleaning tools may introduce variables instead of constant values (`_L1` in the example).
 
 ### 4. Compare changes
+Now that you have expected and generated changes, you can use BART to compare them.
 ![Compare button](https://raw.githubusercontent.com/dbunibas/BART/master/examples/wiki/wiki_compare_tool.png)  
+
+The inputs are the CSV paths, and the score to use when the generated value is a variable.  
 ![Dialog](https://raw.githubusercontent.com/dbunibas/BART/master/examples/wiki/wiki_compare_changes.png)  
