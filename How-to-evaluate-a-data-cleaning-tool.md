@@ -5,7 +5,7 @@ The first step is to start from a clean db and asking BART to generate errors w.
 BART can apply the errors directly on the DBMS (property `applyCellChanges`) or it can export a dirty version of the database on CSV files (property `exportDirtyDB`)
 
 ### 2. Export expected changes
-In order to evaluate a tool, you need to compare expected changes w.r.t. generated changes. You can export expected changes using the property `exportCellChanges` or using the GUI
+In order to evaluate a tool, you need to compare expected changes w.r.t. generated changes. You can export expected changes using the property `exportCellChanges` or using the GUI  
 ![BART Export Changes](https://raw.githubusercontent.com/dbunibas/BART/master/examples/wiki/wiki_export_changes.png)
 
 The CSV format for expected changes requires 3 column (separated by coma).  
@@ -29,3 +29,5 @@ Example
 Note that some data-cleaning tools may introduce variables instead of constant values (`_L1` in the example).
 
 ### 4. Compare changes
+![Compare button](https://raw.githubusercontent.com/dbunibas/BART/master/examples/wiki/wiki_compare_tool.png)  
+![Dialog](https://raw.githubusercontent.com/dbunibas/BART/master/examples/wiki/wiki_compare_changes.png)  
