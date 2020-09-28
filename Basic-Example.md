@@ -38,7 +38,9 @@ t3, 345, Ed, Stark, Winterfell, 101
         </attributeStrategy>
 </dirtyStrategies>
 ```
-Note: Dirty strategies must contain a single **`attributeStrategy`** tag. Inside this tag multiple **`attribute`** can be specified, as the example above.
+**Note**: 
+* Dirty strategies must contain a single **`attributeStrategy`** tag. Inside this tag multiple **`attribute`** can be specified, as the example above.
+* Table and attribute name should be in lowercase
 
 ##### Possible Dirty Strategies
 - `<strategy chars="*" charsToAdd="3">TypoAddString</strategy>`: Add three '*' in a random position. Eg: `3.city: Winterfell -> Win*ter*fe*ll`
