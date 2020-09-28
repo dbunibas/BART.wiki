@@ -25,17 +25,17 @@ t3, 345, Ed, Stark, Winterfell, 101
 ...
 ```
 <dirtyStrategies>
-            <defaultStrategy>
-                <strategy chars="*" charsToAdd="3">TypoAddString</strategy>
-            </defaultStrategy> 
-            <attributeStrategy>
-                <attribute table="person" name="city">
-                    <strategy>TypoActiveDomain</strategy>
-                </attribute>
-                <attribute table="person" name="surname">
-                    <strategy>TypoSwitchValue</strategy>
-                </attribute>
-            </attributeStrategy>
+        <defaultStrategy>
+            <strategy chars="*" charsToAdd="3">TypoAddString</strategy>
+        </defaultStrategy> 
+        <attributeStrategy>
+            <attribute table="person" name="city">
+                <strategy>TypoActiveDomain</strategy>
+            </attribute>
+            <attribute table="person" name="surname">
+                <strategy>TypoSwitchValue</strategy>
+            </attribute>
+        </attributeStrategy>
 </dirtyStrategies>
 ```
 
