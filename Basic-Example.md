@@ -32,6 +32,9 @@ t3, 345, Ed, Stark, Winterfell, 101
                 <attribute table="person" name="city">
                     <strategy>TypoActiveDomain</strategy>
                 </attribute>
+                <attribute table="person" name="surname">
+                    <strategy>TypoSwitchValue</strategy>
+                </attribute>
             </attributeStrategy>
 </dirtyStrategies>
 ```
